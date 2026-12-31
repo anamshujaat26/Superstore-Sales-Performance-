@@ -30,7 +30,7 @@ Total Sales, Total Profit, Total Orders, Profit Margin %, Previous Year Sales, Y
 
 Slicers on the overview and regional pages filter by date, year, region and segment.
 
-![Product Analysis](images/product_analysis.png)
+![Product Analysis](https://github.com/anamshujaat26/Superstore-Sales-Performance-/blob/f5aa6e0958fb6493bdbc027616c2e71eb49368e2/Sales%20Performance%20Dashboard-2.png)
 ![Regional Analysis](images/regional_analysis.png)
 
 ## Key insights
