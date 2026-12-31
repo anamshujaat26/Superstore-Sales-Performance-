@@ -4,7 +4,7 @@ Three-page Power BI dashboard analysing Superstore sales and profit (2015–2018
 
 An interactive three-page Power BI dashboard analysing Superstore retail sales and profit (2015–2018).
 
-![Executive Overview](images/executive_overview.png)
+![Executive Overview](https://github.com/anamshujaat26/Superstore-Sales-Performance-/blob/774d99704afcdc11b402aef09b77b688ddb4fa63/Sales%20Performance%20Dashboard-1.png)
 
 ## Objective
 Transform raw retail data into an executive dashboard showing sales performance, product profitability and regional results.
